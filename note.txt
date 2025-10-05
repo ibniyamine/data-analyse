@@ -1,0 +1,1 @@
+pourquoi traiter les valeurs aberrant: c'est pour eviter que seul les observation qui s'ecartent s'exprime
